@@ -1,0 +1,66 @@
+/* ==========================================================
+   section.css — shared by every section page
+   (professional/, projects/, personal/, curiosity-lab/, writing/).
+   Colours come from the [data-theme] rules in base.css.
+   ========================================================== */
+
+.main-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; }
+.main-nav a { padding: 10px 0; color: var(--muted); }
+.main-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 800;
+  border-bottom: 3px solid currentColor;
+}
+
+.section-hero { padding-top: 24px; padding-bottom: 32px; }
+
+.prompt {
+  margin: 0 0 12px;
+  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.section-hero h1 {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(40px, 11.5vw, 190px);
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  overflow-wrap: break-word;
+}
+
+.lede {
+  margin: 28px 0 0;
+  max-width: 680px;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.soon {
+  margin-top: 48px;
+  padding: 24px;
+  max-width: 680px;
+  border: 2px dashed var(--line);
+  border-radius: 20px;
+}
+.soon p { margin: 0; }
+.soon .term-line {
+  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 15px;
+  color: var(--muted);
+}
+.soon .actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+.soon .actions a {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  font-weight: 600;
+  font-size: 16px;
+}
+.soon .actions a.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.soon .actions a:hover { text-decoration: none; filter: brightness(0.95); }
+
+@media (max-width: 700px) {
+  .lede { font-size: 19px; }
+}

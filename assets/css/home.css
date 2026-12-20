@@ -1,0 +1,173 @@
+/* ==========================================================
+   home.css — homepage only (Giant Type design).
+   ========================================================== */
+
+/* ---------- Ticker ---------- */
+.ticker {
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.ticker-track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  animation: slide 32s linear infinite;
+}
+@keyframes slide {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ---------- Hero ---------- */
+.hero { padding-top: 32px; }
+.hero-name { position: relative; }
+
+h1 {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(56px, 17vw, 250px);
+  line-height: 0.82;
+  letter-spacing: -0.05em;
+}
+
+.sticker {
+  position: absolute;
+  right: 2%;
+  top: -8px;
+  width: clamp(88px, 16vw, 220px);
+  margin: 0;
+  transform: rotate(8deg);
+}
+.sticker-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: 6px solid var(--ink);
+  background: #FF6B2C;
+  color: var(--accent-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  object-fit: cover;
+}
+.sticker figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.intro {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 64px;
+  align-items: flex-start;
+}
+.intro-text { flex: 2 1 480px; }
+.eyebrow {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+.tagline {
+  margin: 12px 0 0;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.about {
+  margin: 16px 0 0;
+  font-size: 18px;
+  color: var(--muted);
+}
+/* ---------- Terminal touches ---------- */
+.prompt,
+.term {
+  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+.prompt {
+  margin: 0 0 16px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.term {
+  flex: 1 1 300px;
+  max-width: 420px;
+  padding: 18px 20px;
+  background: #0E1116;
+  color: #D7E0EA;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.8;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 12px 0 #111A99;
+}
+.term p { margin: 0; }
+.term-cmd { color: #8B96A5; }
+.term-ok { color: #7EE787; }
+.cursor {
+  display: inline-block;
+  width: 9px;
+  height: 18px;
+  background: #7EE787;
+  vertical-align: -3px;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ---------- Section index ---------- */
+.index { margin-top: 72px; border-bottom: 2px solid var(--line); }
+.index a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding: 14px 12px;
+  border-top: 2px solid var(--line);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.index a:hover,
+.index a:focus-visible {
+  background: var(--accent);
+  color: var(--accent-ink);
+  text-decoration: none;
+  outline-offset: -3px;
+}
+.index .num { width: 32px; font-size: 16px; font-weight: 600; }
+.index .name {
+  flex: 1 1 360px;
+  font-size: clamp(40px, 6.5vw, 92px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.index .desc { flex: 0 1 300px; font-size: 16px; }
+
+/* ---------- Phones ---------- */
+@media (max-width: 700px) {
+  .sticker {
+    position: static;
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 24px;
+    transform: rotate(-3deg);
+  }
+  .sticker-photo { width: 110px; flex: none; }
+  .sticker figcaption { margin: 0; text-align: left; }
+  .tagline { font-size: 26px; }
+  .index { margin-top: 48px; }
+  .index a { padding: 14px 4px; }
+}
