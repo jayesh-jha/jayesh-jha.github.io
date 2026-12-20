@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects · Jayesh Nath Jha</title>
-  <meta name="description" content="Things I built when nobody asked. Mostly data, some code, one unbeatable game.">
-  <meta name="robots" content="noindex">
+  <meta name="description" content="Data science, machine learning and development projects by Jayesh Nath Jha: CyberEye, Bengaluru house price prediction, a Minimax tic-tac-toe AI and more.">
   <link rel="canonical" href="https://jayesh-jha.github.io/projects/">
   <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="Projects · Jayesh Nath Jha">
+  <meta property="og:image" content="https://jayesh-jha.github.io/assets/img/projects/cybereye.jpg">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,21 +33,61 @@
   </header>
 
   <main id="main" class="wrap section-hero">
-    <p class="prompt" aria-hidden="true">jayesh@home:~$ cd projects/</p>
+    <p class="prompt" aria-hidden="true">jayesh@home:~$ ls projects/ --sort=best <span style="color: #7EE787">→ 5 items</span></p>
     <h1>PROJECTS</h1>
-    <p class="lede">Things I built when nobody asked. Mostly data, some code, one unbeatable game.</p>
+    <p class="lede">Things I built when nobody asked. Mostly data, some code, one unbeatable game. These are earlier, pre-WorkIndia projects; the code for each is on GitHub.</p>
 
-    <div class="soon">
-      <p class="term-line" aria-hidden="true">$ ls projects/ → building…</p>
-      <p style="margin-top: 8px; font-size: 18px;">Project pages are being refreshed. Meanwhile, the code is all on GitHub.</p>
-      <div class="actions"><a class="primary" href="https://github.com/jayesh-jha" target="_blank" rel="noopener">GitHub ↗</a><a href="/">← Back home</a></div>
+    <div class="bento">
+      <a class="tile big" href="https://github.com/jayesh-jha/CyberEye" target="_blank" rel="noopener" style="background: #2233FF; color: #FFFFFF;">
+        <img src="/assets/img/projects/cybereye.jpg" width="936" height="595" alt="CyberEye app: cybercrime statistics for Andhra Pradesh with a line chart of acquittals from 2017 to 2021" loading="lazy">
+        <span class="kicker" style="color: #D4FF3A;">Data science · Visualisation</span>
+        <span class="t-title">CyberEye</span>
+        <span class="t-body" style="color: #E4E7FF;">Visualisations of cybercrime reported in India from 2017 to 2021, using data released by the National Crime Records Bureau, explored through an interactive Streamlit app.</span>
+        <span class="t-tools mono" style="color: #E4E7FF;">pandas · numpy · matplotlib · plotly · streamlit ↗</span>
+      </a>
+
+      <a class="tile wide" href="https://github.com/jayesh-jha/House_Price_Prediction-BLR" target="_blank" rel="noopener" style="background: #D4FF3A; color: #111111;">
+        <img src="/assets/img/projects/house-prices.jpg" width="1000" height="528" alt="House price prediction app with fields for location, bathrooms, area in square feet and bedrooms" loading="lazy">
+        <span class="kicker">Machine learning</span>
+        <span class="t-title">Bengaluru house prices</span>
+        <span class="t-body">An ML model that predicts Bengaluru house prices from previous trends, using Random Forest and other algorithms.</span>
+        <span class="t-tools mono">pandas · numpy · random forest · scikit-learn · streamlit ↗</span>
+      </a>
+
+      <a class="tile" href="https://github.com/jayesh-jha/tic-tac-toe" target="_blank" rel="noopener" style="background: #FF6B2C; color: #111111;">
+        <img src="/assets/img/projects/tic-tac-toe.jpg" width="680" height="611" alt="Tic-tac-toe board mid-game on a starry background" loading="lazy">
+        <span class="kicker">Development</span>
+        <span class="t-title">Tic-tac-toe AI</span>
+        <span class="t-body">A game of tic-tac-toe powered by the Minimax algorithm. Supposedly impossible to beat.</span>
+        <span class="t-tools mono">javascript · p5 · html · css ↗</span>
+      </a>
+
+      <a class="tile" href="https://github.com/jayesh-jha/courier_charges_analysis" target="_blank" rel="noopener" style="background: #FFFFFF; color: #111111;">
+        <img src="/assets/img/projects/courier-charges.jpg" width="1000" height="423" alt="Donut chart: 54% of orders over-charged, 37.9% under-charged, 8.06% charged correctly" loading="lazy">
+        <span class="kicker">Exploratory data analysis</span>
+        <span class="t-title">B2B courier charges</span>
+        <span class="t-body">E-commerce delivery cost verification: how courier charges relate to product weight, price and delivery location, and whether they were fair.</span>
+        <span class="t-tools mono">python · pandas · numpy · matplotlib ↗</span>
+      </a>
+
+      <a class="tile wide" href="https://github.com/jayesh-jha/crypto_analysis" target="_blank" rel="noopener" style="background: #1E1E22; border: 1px solid #33333A; color: #FFFFFF;">
+        <span class="kicker" style="color: #D4FF3A;">Data science</span>
+        <span class="t-title">Crypto analysis</span>
+        <span class="t-body" style="color: #C9C9D1;">Work in progress: crypto market data pulled from the CoinMarketCap API and explored in a notebook.</span>
+        <span class="t-tools mono" style="color: #C9C9D1;">python · jupyter · coinmarketcap api ↗</span>
+      </a>
+
+      <a class="tile wide dashed mono" href="https://github.com/jayesh-jha" target="_blank" rel="noopener">
+        <span>$ git checkout -b next-project</span>
+        <span style="color: #7EE787;">Switched to a new branch. Everything else lives on GitHub ↗</span>
+      </a>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Jayesh Nath Jha</span>
-      <code>-- this page is under construction</code>
+      <span>© 2026 Jayesh Nath Jha · <a href="/" style="text-decoration: underline;">back home</a></span>
+      <code>-- every repo is on github.com/jayesh-jha</code>
     </div>
   </footer>
 </body>
